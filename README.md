@@ -1,70 +1,49 @@
-# API de Logística
+# Logistics Management API
 
-API REST desenvolvida em **Java + Spring Boot** para gerenciamento de entregas, pedidos, motoristas e clientes.
+A Java REST API for managing customers, drivers, orders and deliveries.
 
-## Sobre o projeto
+## Overview
 
-Esta aplicação permite cadastrar clientes, motoristas e pedidos, além de controlar entregas e registrar o histórico de movimentações do sistema.
+The application models logistics operations and tracks delivery status and movement history.
 
-O projeto foi desenvolvido utilizando arquitetura em camadas, separando responsabilidades entre **Controller**, **Service**, **Repository**, **DTO** e **Mapper**, seguindo boas práticas de desenvolvimento de APIs REST.
+## Features
 
-## Funcionalidades
+- Customer, driver and order registration.
+- Delivery management and status updates.
+- Movement history and operational reports.
+- Request validation and global exception handling.
+- Swagger/OpenAPI documentation.
 
-- Cadastro de clientes
-- Cadastro de motoristas
-- Cadastro de pedidos
-- Controle de entregas
-- Atualização de status da entrega
-- Histórico de movimentações
-- Relatórios operacionais
-- Validação de dados
-- Tratamento global de exceções
-- Documentação automática com Swagger
+## Technology stack
 
-## Tecnologias utilizadas
+Java 21, Spring Boot 4.1.1, Spring Web MVC, Spring Validation, Spring Data, Lombok, SpringDoc OpenAPI and Maven.
 
-- Java 21
-- Spring Boot 4.1.1
-- Spring Web MVC
-- Spring Validation
-- Spring Data (Repository)
-- Lombok
-- SpringDoc OpenAPI (Swagger)
-- Maven
+## Architecture
 
-## Como executar
-
-### Pré-requisitos
-
-- Java 21
-- Maven 3.9+
-
-### Clone o repositório
-
-```bash
-git clone https://github.com/seu-usuario/api-logistica.git
+```mermaid
+flowchart LR
+    C[HTTP client] --> A[Controller]
+    A --> S[Service]
+    S --> R[Repository]
+    A --> M[DTO / Mapper]
 ```
 
-### Entre na pasta
+Controllers handle HTTP requests, services implement business rules, repositories manage data access, and DTOs and mappers separate API contracts from domain objects.
+
+## Getting started
+
+Requirements: Java 21 and Maven 3.9+.
 
 ```bash
-cd api-logistica
-```
-
-### Execute o projeto
-
-```bash
+git clone https://github.com/arthurSchgg/04-Atividade---API-de-Logistica.git
+cd 04-Atividade---API-de-Logistica
 ./mvnw spring-boot:run
 ```
 
-Ou no Windows:
+On Windows, use `mvnw.cmd spring-boot:run`.
 
-```bash
-mvnw.cmd spring-boot:run
-```
+The documented local address is `http://localhost:8089`. Consult the configured OpenAPI interface for endpoint contracts.
 
-A aplicação será iniciada em:
+## Author
 
-```text
-http://localhost:8089
-```
+[Arthur Miguel Schlichting](https://github.com/arthurSchgg)
